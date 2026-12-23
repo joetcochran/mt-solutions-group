@@ -54,11 +54,11 @@
     const entries = [...query.entries()];
     return entries.length > 0 && entries.every(([key, value]) => patterns[key]?.test(value));
   };
-  const titles = { '/selected-work.html': 'Selected Work | Virtastack', '/get-started.html': '30-Day Risk-Free AI Trial | Virtastack' };
+  const titles = { '/selected-work.html': 'Selected Work | CochranAI', '/get-started.html': '30-Day Risk-Free AI Trial | CochranAI' };
   const page = {
     page_location: location.origin + location.pathname,
     page_referrer: safeReferrer(),
-    page_title: titles[location.pathname] || 'Virtastack'
+    page_title: titles[location.pathname] || 'CochranAI'
   };
   function startClarity() {
     // Clarity observes the actual URL. Allow only known campaign parameters;

@@ -1,14 +1,14 @@
-# Virtastack
+# CochranAI
 
-Static brochure site for Joe Cochran's practical software and AI consulting, published on GitHub Pages at https://virtastack.com/.
+Static brochure site for CochranAI's practical software and AI systems, published on GitHub Pages at https://virtastack.com/ while the new brand's domain transition is planned.
 
 ## Pages and behavior
 
-- `index.html`: positioning, a free workflow consultation as the primary offer, clear service and buyer-fit sections, a 30-day pilot as the secondary offer, selected-work previews, bio, and direct contact.
-- `selected-work.html` and `work.js`: accessible tabs with four-step SVG/CSS workflow illustrations, pause/replay controls, keyboard navigation, deep links, reduced-motion support, and expandable stories covering three systems Joe built in previous roles. Client identities and proprietary artifacts are omitted; workflow illustrations are labeled, with no invented results.
-- `get-started.html`: a short free-consultation form followed by the 30-day pilot details. A fork lets a visitor either talk through "I don't know where to start" (a short AI Coach form) or answer a branching questionnaire for "I have a specific pain point," which adapts based on team size, revenue, and where it hurts most. All submission paths collect a name and reply email before sending to Joe.
+- `index.html`: positioning, a free workflow consultation as the primary offer, clear service and buyer-fit sections, a 30-day pilot as the secondary offer, selected-work previews, and company-level positioning.
+- `selected-work.html` and `work.js`: accessible tabs with four-step SVG/CSS workflow illustrations, pause/replay controls, keyboard navigation, deep links, reduced-motion support, and expandable stories covering three systems from prior engagements. Client identities and proprietary artifacts are omitted; workflow illustrations are labeled, with no invented results.
+- `get-started.html`: a short free-consultation form followed by the 30-day pilot details. A fork lets a visitor either talk through "I don't know where to start" (a short AI Coach form) or answer a branching questionnaire for "I have a specific pain point," which adapts based on team size, revenue, and where it hurts most. All submission paths collect a name and reply email before sending to CochranAI's designated inbox.
 - `app.js`: shared navigation (menu toggle, footer year, scroll-reveal) used by every page.
-- Submissions on `get-started.html` (the consultation form, AI Coach form, and questionnaire) POST directly to Web3Forms, a third-party form-delivery API, using a public site access key embedded in the page; Web3Forms forwards the message to Joe's inbox automatically. If that request fails, the page falls back to opening a `mailto:` draft instead. The questionnaire also lets the visitor copy or download its brief as plain text. No response is persisted in the browser after refresh, and there is no site-side backend or database.
+- Submissions on `get-started.html` (the consultation form, AI Coach form, and questionnaire) POST directly to Web3Forms, a third-party form-delivery API, using a public site access key embedded in the page; Web3Forms forwards the message to CochranAI's designated inbox automatically. If that request fails, the page falls back to opening a `mailto:` draft instead. The questionnaire also lets the visitor copy or download its brief as plain text. No response is persisted in the browser after refresh, and there is no site-side backend or database.
 - Real AI analysis remains future work. The selected-work visuals are illustrative, not working client-system demos.
 
 ## Local preview
@@ -31,7 +31,7 @@ Before the domain cutover, configure inbound forwarding and outbound sending for
 
 `analytics.js` uses GA4 `G-7DQS782PJN`, the connected Google Ads destination `AW-18510570602`, and Microsoft Clarity `yjpn9hzcac` on the production homepage, selected-work page, and get-started page only. `privacy.html` provides preferences without tracking itself. Unlisted drafts and non-production hosts are excluded.
 
-**Deployment check:** Enhanced measurement was verified OFF in the Google-served tag on September 17, 2026. Keep it OFF in GA4 Admin → Data streams → Virtastack web stream. Keep automatic form/outbound collection off. Custom events deliberately never include link URLs or user text.
+**Deployment check:** Enhanced measurement was verified OFF in the Google-served tag on September 17, 2026. Keep it OFF in the existing GA4 web stream (the dashboard name may lag the public rebrand). Keep automatic form/outbound collection off. Custom events deliberately never include link URLs or user text.
 
 - Basic consent: the Google tag is not requested until opt-in. No tracking requests are made after rejection; the site remains usable.
 - Footer Analytics preferences permits withdrawal. The Google disable flags for both GA4 and Ads and the Clarity stop API stop collection; accessible provider cookies are removed. Consent preferences and GA cookies expire after 180 days; Clarity controls its cookie lifetimes.

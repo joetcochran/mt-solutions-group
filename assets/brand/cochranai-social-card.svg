@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">CochranAI</title>
+  <desc id="desc">CochranAI — your business, orchestrated.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d2035"/><stop offset="1" stop-color="#050c16"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0ca70"/><stop offset="0.48" stop-color="#d3a544"/><stop offset="1" stop-color="#9b6518"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="none" stroke="#d3a544" opacity=".16">
+    <path d="M0 500c190-120 350 80 560-25s390 20 640-95"/>
+    <path d="M0 535c190-120 350 80 560-25s390 20 640-95"/>
+    <path d="M0 570c190-120 350 80 560-25s390 20 640-95"/>
+  </g>
+  <g transform="translate(92 150) scale(2.45)">
+    <path fill="#f5f1e8" d="M55 20 18 40v48l37 20 13-12-31-17V49l31-17z"/>
+    <path fill="url(#gold)" d="m78 20 37 88H96L78 62l-17 46H42z"/>
+    <path fill="#07111f" d="M68 76h28l8 19H61z"/>
+  </g>
+  <text x="430" y="292" fill="#f5f1e8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="104" font-weight="700" letter-spacing="-5">Cochran<tspan fill="url(#gold)">AI</tspan></text>
+  <path d="M438 342h590" stroke="#d3a544" stroke-width="2"/>
+  <text x="438" y="410" fill="#dce3eb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="600" letter-spacing="7">YOUR BUSINESS, ORCHESTRATED.</text>
+  <g filter="url(#glow)" fill="#d3a544"><circle cx="1014" cy="519" r="5"/><circle cx="1070" cy="519" r="5"/><circle cx="1126" cy="519" r="5"/></g>
+  <path d="M774 519h240m5 0h46m10 0h46" stroke="#d3a544" stroke-width="2" opacity=".75"/>
+</svg>
