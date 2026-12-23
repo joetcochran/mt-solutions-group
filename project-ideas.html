@@ -41,6 +41,11 @@
 .idea-detail{padding:18px 20px;border:1px dashed rgba(37,99,235,.28);border-radius:14px;background:var(--mint-pale)}
 .idea-detail p:first-child{margin:0 0 6px;color:var(--forest);font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
 .idea-detail p:last-child{margin:0;color:#526077;font-size:.9rem;font-style:normal;line-height:1.55}
+.idea-example{max-width:1070px;margin:20px 0 0}
+.idea-example a{display:block;border:1px solid rgba(23,61,81,.14);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 14px 34px rgba(23,48,83,.1);transition:transform .2s ease,box-shadow .2s ease}
+.idea-example a:hover{transform:translateY(-2px);box-shadow:0 18px 38px rgba(23,48,83,.15)}
+.idea-example img{display:block;width:100%;height:auto}
+.idea-example figcaption{margin:9px 3px 0;color:#68748a;font-size:.78rem;line-height:1.5}
 .ideas-note{max-width:740px;margin:36px 0 0;padding:20px 24px;background:rgba(255,255,255,.78);border:1px solid rgba(37,99,235,.1);border-radius:16px;color:#526077;font-size:.92rem;line-height:1.6}
 .ideas-cta{padding-block:56px 10px}
 .ideas-cta .button{margin-top:6px}
@@ -133,6 +138,12 @@
       <div class="idea-detail"><p>The manual work today</p><p>When a payer places several hundred Medicaid claims into pre-payment review, clinicians must pull supporting records from the EHR, billing platform, and document repositories. They check signatures, confirm that diagnosis and procedure codes are supported, assess narrative documentation against an approved qualitative rubric, assemble each packet, and upload it to the payer portal—all before returning to patient care.</p></div>
       <div class="idea-detail"><p>How Executive Samurai changes it</p><p>Executive Samurai finds the supporting records, checks for missing signatures and coding inconsistencies, applies the clinic’s approved rubric to narrative notes, and routes exceptions for human review. It assembles each submission, preserves an audit trail, and uploads the approved packet to the payer portal. The workflow can run on-premises so PHI processing remains inside the clinic’s controlled environment, supporting HIPAA-regulated operations while only the authorized claim package is transmitted to the payer.</p></div>
     </div>
+    <figure class="idea-example">
+      <a href="assets/outpatient-clinic-claims-audit.jpg" target="_blank" rel="noopener" aria-label="Open the full-size sample outpatient clinic claims audit view">
+        <img src="assets/outpatient-clinic-claims-audit.jpg" width="1720" height="1140" alt="Sample outpatient clinic claims dashboard showing 520 claims, missing documents, review status, document completeness, signature checks, diagnosis documentation, and procedure-code audit results" loading="lazy" decoding="async" />
+      </a>
+      <figcaption>Illustrative sample data. Issue categories can overlap; this view surfaces claim readiness and audit exceptions before human approval and payer submission. Open the image to inspect the full-size audit view.</figcaption>
+    </figure>
   </div>
 </article>
 
