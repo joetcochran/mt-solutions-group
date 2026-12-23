@@ -542,8 +542,36 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--coral-dark); ou
 }
 @media(prefers-reduced-motion: reduce) { .scene-step.is-current { transform: none; } .is-playing .is-current .scene-icon svg { animation: none; } }
 
-/* Homepage typing demo: scripted chat, reuses the window-bar mock-browser chrome. */
+/* Homepage managed-service console, reuses the window-bar mock-browser chrome. */
 .demo-section { padding-top: 20px; }
+.managed-window { position: relative; max-width: 980px; margin: 0 auto; overflow: hidden; color: #e8edf3; background: #07111f; border: 1px solid rgba(211,165,68,.28); border-radius: 30px; box-shadow: 0 36px 80px rgba(7,17,31,.22); }
+.managed-window .window-bar { margin-inline: 0; padding-inline: 24px; background: #0d2035; border-bottom-color: rgba(211,165,68,.18); }
+.managed-window .window-bar p { color: #e8edf3; }
+.managed-window .window-bar b { display: inline-flex; align-items: center; gap: 7px; color: #b9efc9; }
+.managed-window .window-bar b i { width: 7px; height: 7px; border-radius: 50%; background: #69d38c; box-shadow: 0 0 9px rgba(105,211,140,.8); }
+.managed-body { display: grid; grid-template-columns: minmax(0,1.55fr) minmax(240px,.7fr); gap: 1px; background: rgba(211,165,68,.16); }
+.managed-workflow, .managed-owner { background: #0a1828; }
+.managed-workflow { padding: clamp(22px,4vw,38px); }
+.managed-workflow-head { display: flex; justify-content: space-between; gap: 18px; align-items: center; margin-bottom: 22px; }
+.managed-workflow-head div { display: flex; flex-direction: column; gap: 5px; }
+.managed-workflow-head small, .managed-owner-kicker { color: #98a9ba; font-size: .64rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.managed-workflow-head strong { color: #f6f1e7; font-size: 1.18rem; }
+.managed-workflow-head > span { padding: 6px 10px; color: #b9efc9; border: 1px solid rgba(105,211,140,.35); border-radius: 999px; font-size: .62rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+.managed-checks { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.managed-checks li { display: grid; grid-template-columns: 34px minmax(0,1fr) auto; gap: 13px; align-items: center; padding: 15px 16px; border: 1px solid rgba(166,188,211,.18); border-radius: 12px; background: rgba(18,43,66,.68); }
+.managed-checks li > span { color: #d3a544; font: 800 .66rem/1 Inter,sans-serif; }
+.managed-checks li div { display: flex; min-width: 0; flex-direction: column; gap: 3px; }
+.managed-checks strong { color: #f6f1e7; font-size: .86rem; }
+.managed-checks small { overflow: hidden; color: #9fb0c0; font-size: .7rem; text-overflow: ellipsis; white-space: nowrap; }
+.managed-checks li > b { color: #e8c979; font-size: .58rem; letter-spacing: .06em; text-transform: uppercase; }
+.managed-owner { display: flex; flex-direction: column; padding: clamp(22px,4vw,38px); }
+.managed-owner-kicker { margin: 0 0 17px; color: #d3a544; }
+.managed-owner ul { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.managed-owner li { position: relative; padding-left: 18px; color: #dbe3eb; font-size: .8rem; }
+.managed-owner li::before { content: "✓"; position: absolute; left: 0; color: #69d38c; font-weight: 800; }
+.managed-owner > div { margin-top: auto; padding-top: 30px; }
+.managed-owner > div small { display: block; margin-bottom: 7px; color: #98a9ba; font-size: .65rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.managed-owner > div strong { display: block; color: #f0ca70; font-size: .9rem; line-height: 1.45; }
 .demo-window { position: relative; max-width: 760px; margin: 0 auto; overflow: hidden; background: #fff; border: 1px solid rgba(37, 99, 235, .1); border-radius: 30px; box-shadow: 0 36px 80px rgba(11, 18, 32, .14); }
 .demo-window .window-bar { margin-inline: 0; padding-inline: 24px; }
 .demo-chat { display: flex; flex-direction: column; gap: 16px; min-height: 360px; max-height: 460px; padding: 28px 26px 32px; overflow-y: auto; }
@@ -571,6 +599,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--coral-dark); ou
 .memory-teaser h3 { font: 500 clamp(1.5rem, 3vw, 2rem)/1.2 Georgia, serif; letter-spacing: -.03em; color: var(--ink-deep); margin: 0 0 12px; }
 .memory-teaser p:not(.eyebrow) { color: #334155; margin: 0 0 16px; }
 @media (max-width: 680px) {
+  .managed-body { grid-template-columns: 1fr; }
+  .managed-checks li { grid-template-columns: 28px minmax(0,1fr); }
+  .managed-checks li > b { grid-column: 2; }
+  .managed-owner > div { margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(211,165,68,.18); }
   .demo-chat { min-height: 300px; max-height: 400px; padding: 20px 16px 24px; }
   .chat-line { max-width: 92%; }
   .chat-bubble { font-size: .86rem; }
@@ -620,7 +652,7 @@ body { overflow-x: hidden; background: var(--paper); }
   clip-path: inset(0 -100vmax);
 }
 .hero::before {
-  content: ""; position: absolute; inset: 0 -100vmax; pointer-events: none;
+  content: ""; position: absolute; inset: 0; pointer-events: none;
   background:
     radial-gradient(circle at 72% 42%, rgba(211,165,68,.13), transparent 27%),
     repeating-radial-gradient(ellipse at 30% 100%, transparent 0 34px, rgba(211,165,68,.055) 35px 36px);
@@ -658,7 +690,7 @@ body { overflow-x: hidden; background: var(--paper); }
 .button-primary { color: #07111f; background: linear-gradient(135deg, #f0ca70, #b98527); box-shadow: 0 14px 30px rgba(185,133,39,.22); }
 .button-primary:hover { color: #07111f; background: linear-gradient(135deg, #f7d98f, #d3a544); box-shadow: 0 18px 34px rgba(185,133,39,.3); }
 .button-secondary { color: #7d5114; background: var(--mint-pale); }
-.service-card, .work-card, .engagement-card, .demo-window, .trial-card, .workflow-theater { box-shadow: 0 16px 44px rgba(7,17,31,.07); }
+.service-card, .work-card, .engagement-card, .demo-window, .managed-window, .trial-card, .workflow-theater { box-shadow: 0 16px 44px rgba(7,17,31,.07); }
 .fit-section, .about-card, .site-footer { background-color: #07111f; }
 .about-card::after { border-color: rgba(211,165,68,.25); box-shadow: 0 0 0 55px rgba(211,165,68,.05), 0 0 0 110px rgba(211,165,68,.025); }
 .trust-strip { background: #0d2035; }

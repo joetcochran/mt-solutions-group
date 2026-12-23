@@ -54,7 +54,7 @@
     const entries = [...query.entries()];
     return entries.length > 0 && entries.every(([key, value]) => patterns[key]?.test(value));
   };
-  const titles = { '/selected-work.html': 'Selected Work | CochranAI', '/get-started.html': '30-Day Risk-Free AI Trial | CochranAI' };
+  const titles = { '/selected-work.html': 'Selected Work | CochranAI', '/get-started.html': '30-Day Managed AI Pilot | CochranAI' };
   const page = {
     page_location: location.origin + location.pathname,
     page_referrer: safeReferrer(),
